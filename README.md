@@ -25,15 +25,7 @@ Chitraagni is another independent product-engineering project: its current core 
 
 ## Agent-system architecture
 
-```mermaid
-flowchart LR
-    A["AI client"] --> M["Typed MCP tools"]
-    M --> P["Scoped authorization"]
-    P --> R["Local runtime / service API"]
-    R --> T["Application or device"]
-    T --> E["Observed results"]
-    E --> A
-```
+![Megas Moves agent-system architecture: AI client → Typed MCP tools → Scoped authorization → Local runtime / service API → Application or device → Observed results → AI client](assets/agent-system-architecture.svg)
 
 Conceptual view of the Megas Moves architecture. See the source and case study for implementation scope and limitations.
 
