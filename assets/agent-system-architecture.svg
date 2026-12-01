@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520" role="img" aria-labelledby="title desc">
+  <title id="title">Megas Moves agent-system architecture</title>
+  <desc id="desc">AI client, typed MCP tools, scoped authorization, local runtime or service API, application or device, observed results, and feedback to the AI client.</desc>
+  <rect x="1" y="1" width="518" height="518" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g stroke="#57606a" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M219 76 V100 M213 94 L219 100 L225 94"/>
+    <path d="M219 158 V182 M213 176 L219 182 L225 176"/>
+    <path d="M219 240 V264 M213 258 L219 264 L225 258"/>
+    <path d="M219 322 V346 M213 340 L219 346 L225 340"/>
+    <path d="M219 404 V428 M213 422 L219 428 L225 422"/>
+    <path d="M414 457 H472 V47 H414" stroke="#0969da" stroke-dasharray="5 5"/>
+    <path d="M423 41 L414 47 L423 53" stroke="#0969da"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="24" y="18" width="390" height="58" rx="9" fill="#ddf4ff" stroke="#54aeff"/>
+    <rect x="24" y="100" width="390" height="58" rx="9" fill="#fff" stroke="#afb8c1"/>
+    <rect x="24" y="182" width="390" height="58" rx="9" fill="#fff" stroke="#afb8c1"/>
+    <rect x="24" y="264" width="390" height="58" rx="9" fill="#fff" stroke="#afb8c1"/>
+    <rect x="24" y="346" width="390" height="58" rx="9" fill="#fff" stroke="#afb8c1"/>
+    <rect x="24" y="428" width="390" height="58" rx="9" fill="#dafbe1" stroke="#4ac26b"/>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#24292f">
+    <text x="219" y="54">AI client</text>
+    <text x="219" y="136">Typed MCP tools</text>
+    <text x="219" y="218">Scoped authorization</text>
+    <text x="219" y="300">Local runtime / service API</text>
+    <text x="219" y="382">Application or device</text>
+    <text x="219" y="464">Observed results</text>
+  </g>
+  <text x="492" y="252" transform="rotate(-90 492 252)" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="600" fill="#0969da">Feedback</text>
+</svg>
