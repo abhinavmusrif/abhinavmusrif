@@ -1,43 +1,57 @@
-# Abhinav Musrif
+# Hi, I'm Abhinav Musrif 👋
 
-**Applied AI Engineering · Agentic AI · LLM Applications · Model Context Protocol (MCP)**
+**Applied AI Engineer** · Agentic AI · LLM Applications · Model Context Protocol (MCP)
 
-2025 B.Tech Computer Science and Engineering graduate, VIT Chennai · Hyderabad, India
+B.Tech CSE '25, VIT Chennai · Hyderabad, India
 
-[Portfolio](https://abhinavmusrif.me/) · [LinkedIn](https://www.linkedin.com/in/abhinav-musrif-0a4738432/) · [Amretra Dynamics](https://github.com/Amretra-Dynamics)
+[Portfolio](https://abhinavmusrif.me) · [LinkedIn](https://www.linkedin.com/in/abhinavmusrif)
 
-## What I work on
+---
 
-I build the software layer that connects AI agents to real applications, tools, and devices. My independent engineering work focuses on typed tool interfaces, API integration, execution state, permission boundaries, failure recovery, and observable outcomes.
+## What I build
 
-I am looking for entry-level **AI Engineer, Applied AI Engineer, Generative AI Engineer, LLM Engineer, and Agentic AI Engineer** opportunities, including paid AI engineering internships, across India or eligible remote locations.
+The software layer that connects AI agents to real applications, tools, and devices: typed tool interfaces, scoped permissions, execution state, failure recovery, and observable results.
 
-## Selected engineering projects
+**Open to:** entry-level and internship roles in AI Engineering, Applied AI, Generative AI, LLM, and Agentic AI. India or eligible remote.
 
-| Project | What it demonstrates |
+---
+
+## Featured projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Megas Moves**](https://github.com/Amretra-Dynamics/megasmoves) | Open-source agent runtime for cross-device automation via MCP, with scoped permissions, local execution, and browser/device interfaces. *Engineering preview.* | Python, MCP |
+| [**PatchProof Sandbox**](https://github.com/abhinavmusrif/patchproof-sandbox) | Deterministic sandbox for evaluating AI coding agents on testing, debugging, and safe maintenance. Hidden regression checks and reward-hacking detection penalize tested shortcut patches. *Prototype, 3 tasks.* | Python, FastAPI, Pydantic, Docker |
+| [**Overwatch**](https://github.com/abhinavmusrif/overwatch) | Backend incident-triage prototype with context inspection, risk scoring, deterministic fallback analysis, and postmortems. | Python |
+| [**Industrial Edge Controller & Digital Twin**](https://github.com/abhinavmusrif/industrial-edge-controller) | Software-only C++17 simulation of an industrial edge controller. | C++17 |
+
+---
+
+## How Megas Moves works
+
+![AI client → Typed MCP tools → Scoped authorization → Local runtime / service API → Application or device → Observed results](assets/agent-system-architecture.svg)
+
+*Conceptual view. See the repo for implementation scope and limitations.*
+
+---
+
+## Toolkit
+
+| Area | Skills |
 | --- | --- |
-| [Megas Moves](https://github.com/Amretra-Dynamics/megasmoves) | Cross-platform agent tooling and MCP operator architecture: scoped permissions, local execution, browser/device interfaces, state and evidence. Active engineering preview. |
-| [Megas Moves case study](https://github.com/abhinavmusrif/megas-moves-case-study) | Agent workflow coordination, worker sessions, command leasing, ordered events and verification. Architecture case study. |
-| [Software Lifecycle Env](https://github.com/abhinavmusrif/software-lifecycle-env) | Deterministic AI-agent evaluation prototype for testing, debugging and maintenance, including hidden regression checks and a FastAPI interface. |
-| [Overwatch](https://github.com/abhinavmusrif/overwatch) | Backend incident triage prototype with context inspection, risk scoring, deterministic fallback analysis and postmortems. |
+| **Applied AI** | Agent integrations, MCP, tool execution, workflow orchestration, agent evaluation |
+| **Backend** | Python, FastAPI, TypeScript, REST APIs, SQL, PostgreSQL |
+| **Engineering** | Git, Linux, Docker, typed schemas, authentication, deterministic checks, observability |
+| **Learning now** | RAG, embeddings, vector search, context engineering, LLM evaluation, agent frameworks |
 
-Chitraagni is another independent product-engineering project: its current core is deterministic, with structured state, APIs, code generation and external AI interoperability through Megas MCP. It does not require an LLM to operate.
+---
 
-## Agent-system architecture
+## Principles
 
-![Megas Moves agent-system architecture: AI client → Typed MCP tools → Scoped authorization → Local runtime / service API → Application or device → Observed results → AI client](assets/agent-system-architecture.svg)
+I label prototypes and previews honestly, and I prefer source-backed evidence over unverified metrics.
 
-Conceptual view of the Megas Moves architecture. See the source and case study for implementation scope and limitations.
+---
 
-## Technical toolkit
+## Let's connect
 
-- **Applied AI:** agent integrations, MCP, tool execution, workflow orchestration, agent evaluation prototypes.
-- **Software foundations:** Python, FastAPI, TypeScript, REST APIs, JSON, SQL, PostgreSQL, Git, Linux, Docker.
-- **Engineering practices:** typed schemas, authentication, scoped permissions, deterministic checks, observability and failure handling.
-- **Currently deepening:** RAG, embeddings, vector search, prompt/context engineering, LLM evaluation and agent orchestration frameworks.
-
-Additional systems work: [Industrial Edge Controller & Digital Twin](https://github.com/abhinavmusrif/industrial-edge-controller), a software-only C++17 simulation.
-
-I distinguish prototypes and engineering previews from released production software, and prefer source-backed evidence over unverified metrics.
-
-**Open to AI engineering opportunities.** [View my portfolio](https://abhinavmusrif.me/) or [connect on LinkedIn](https://www.linkedin.com/in/abhinav-musrif-0a4738432/).
+Hiring for an AI engineering role or internship? Reach me through my [portfolio](https://abhinavmusrif.me) or [LinkedIn](https://www.linkedin.com/in/abhinavmusrif).
