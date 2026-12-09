@@ -4,7 +4,9 @@
 
 B.Tech CSE '25, VIT Chennai · Hyderabad, India
 
-[Portfolio](https://abhinavmusrif.me) · [LinkedIn](https://www.linkedin.com/in/abhinavmusrif)
+[Official portfolio](https://abhinavmusrif.me/) · [LinkedIn](https://www.linkedin.com/in/abhinavmusrif/) · [Instagram](https://www.instagram.com/abhinavmusrif/)
+
+Also known as **Musrif Abhinav**.
 
 ---
 
